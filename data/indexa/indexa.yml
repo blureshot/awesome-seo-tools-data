@@ -1,0 +1,12 @@
+name: "Indexa"
+description: "Mac and Windows menu-bar app that checks your sitemap daily and submits new and changed URLs to Bing, Yandex, Naver, Seznam and Yep through IndexNow, plus eligible job and livestream pages to the Google Indexing API, using your own Google Cloud project and IndexNow key. Submission does not guarantee indexing. Pay once ($19 launch price, regular $49)."
+source_url: "https://indexa.richexplorer.com/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "paid"
+  - "desktop"
+  - "indexing"
+  - "google"
+icon_url: "https://icons.duckduckgo.com/ip3/indexa.richexplorer.com.ico"
+markdown: "## Pricing\n\nPaid. $19 one-time lifetime licence for the first 100 customers (regular price $49), with free updates for version 1.x. 7-day free trial, no card.\n\n## Links\n\n- Website: <https://indexa.richexplorer.com/>\n"
+updated_at: "2026-12-26 15:51"
