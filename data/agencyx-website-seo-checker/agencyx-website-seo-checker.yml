@@ -1,0 +1,9 @@
+name: "AgencyX Website SEO Checker"
+description: "Free page checker that scores a URL out of 100 across 31 on-page and technical checks and gives a report link to share. No signup."
+source_url: "https://agencyx.dev/tools/website-seo-checker"
+category: "Technical SEO & Site Audits"
+tags:
+  - "site-audit"
+icon_url: "https://icons.duckduckgo.com/ip3/agencyx.dev.ico"
+markdown: "## Pricing\n\nFree, no signup.\n\n## What it checks\n\n- Title and meta description\n- Headings and image alt text\n- Canonical, robots, language and viewport tags\n- Open Graph tags\n- JSON-LD structured data\n- HTTPS, redirects, compression, robots.txt and sitemap\n- Render-blocking scripts, image sizes and page weight\n\n## Links\n\n- Website: <https://agencyx.dev/tools/website-seo-checker>\n"
+updated_at: "2026-12-27 08:00"
