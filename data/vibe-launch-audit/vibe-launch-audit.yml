@@ -1,0 +1,10 @@
+name: "vibe-launch-audit"
+description: "Free, open-source 12-point pre-launch audit CLI and AI agent skill for vibe-coded sites: indexing, social cards, sitemap, favicon, viewport, JSON-LD and leaked secrets."
+source_url: "https://github.com/yfdcbigb/vibe-launch-audit"
+category: "Open-Source SEO Tools"
+tags:
+  - "open-source"
+  - "cli"
+  - "python"
+  - "site-audit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
