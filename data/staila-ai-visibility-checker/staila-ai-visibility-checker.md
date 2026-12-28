@@ -13,4 +13,4 @@ It is a free tool from Staila, an AI SEO and GEO agency.
 
 ## Links
 
-- Checker: <https://staila.app/ai-visibility-checker?utm_source=everworks&utm_medium=directory&utm_campaign=staila>
+- Checker: <https://staila.app/ai-visibility-checker>
