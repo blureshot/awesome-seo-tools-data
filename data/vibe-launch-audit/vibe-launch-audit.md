@@ -4,7 +4,7 @@ vibe-launch-audit is a zero-dependency Python CLI (Python 3.9+) that runs 12 pre
 
 ## Pricing
 
-Free. Open source under the MIT license.
+The CLI and its SKILL.md are free and open source under the MIT license. The maker also sells paid launch packs that add an HTML auto-fixer, social card templates and a GitHub Actions gate.
 
 ## Links
 
